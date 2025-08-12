@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar — Berkshire Rewired</title>
+<style>
+:root { --bg:#0b0f14; --card:#121821; --muted:#8aa0b4; --text:#e6eef5; }
+html,body { margin:0; background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+header { padding:22px 16px; border-bottom:1px solid #1e2936; position:sticky; top:0; background:#0b0f14dd; backdrop-filter:blur(8px) }
+main { max-width:1100px; margin:0 auto; padding:16px; display:grid; gap:16px }
+.card { background:#121821; border:1px solid #1b2430; border-radius:12px; padding:14px }
+iframe { width:100%; height:80vh; border:1px solid #1b2430; border-radius:12px; background:#0f1620 }
+a.btn { display:inline-block; padding:8px 12px; border:1px solid #274058; border-radius:10px; color:var(--text); text-decoration:none; margin-right:8px }
+.tiny { color:#8aa0b4; font-size:12px }
+footer { text-align:center; padding:10px; font-size:12px; color:#888 }
+</style>
+</head>
+<body>
+<header>
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <h2 style="margin:0">Catalyst Calendar</h2>
+    <a class="btn" href="./index.html">← Back to Tracker</a>
+  </div>
+</header>
+<main>
+  <section class="card">
+    <div class="tiny">Embedded Google Calendar (public .ics rendered by Google).</div>
+    <iframe src="https://calendar.google.com/calendar/ical/7d024465975f514c1e01a6adc0a6367eaca199a05d43a07358d053e7ed71489b%40group.calendar.google.com/public/basic.ics" title="Calendar"></iframe>
+  </section>
+</main>
+<footer>Command Center v5 — embedded-only build</footer>
+</body>
+</html>
